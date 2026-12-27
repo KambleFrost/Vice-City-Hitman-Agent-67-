@@ -48,6 +48,14 @@ The mod also needs VISE's standard script libraries in `scripts\lib` (`phone_com
 - Knife and long-range bonuses, plus "quiet" and "no police" terms
 - Five ranks with rising pay, and stats in the Contracts app
 
+
+<img width="2560" height="1440" alt="larp 2026-12-26 17-55-55_7" src="https://github.com/user-attachments/assets/ff782665-8716-4a84-b3eb-dd14b832da52" />
+<img width="2560" height="1440" alt="larp 2026-12-26 17-46-58_5" src="https://github.com/user-attachments/assets/bb513a28-e34b-4ec0-b0e1-ec23baa68bad" />
+<img width="2560" height="1440" alt="larp 2026-12-26 17-46-18_4" src="https://github.com/user-attachments/assets/08061bf9-ab7e-40ca-bc31-f72fd9825311" />
+<img width="1672" height="941" alt="vice_city_hitman_agent_67_under_2mb_q92" src="https://github.com/user-attachments/assets/9c3526c1-7168-4482-83e1-f800b1af25d2" />
+<img width="2560" height="1440" alt="larp 2026-12-26 18-07-06_11" src="https://github.com/user-attachments/assets/33273e05-95b3-4cfb-9741-f6922d35a376" />
+
+
 ## Troubleshooting
 
 - "can't start, failed to load from scripts/lib": the libraries named after that message are missing.
