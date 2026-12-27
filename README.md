@@ -3,7 +3,8 @@
 Turn your in-game phone into a hitman's job line. An Unknown Number texts you contracts. Accept, haggle
 or walk away, track down the target, make the hit and get paid into your BuckMe account.
 
-**Version:** 0.9.6 (beta)
+**Version:** 0.9.7 (beta)
+**Content warning:** some mission messages contain strong language and violence.
 **Source code:** [`hitman_contracts.luau`](hitman_contracts.luau). This is the complete mod, a plain Luau script with no build step.
 
 ## Supported versions
@@ -26,7 +27,9 @@ The mod also needs VISE's standard script libraries in `scripts\lib` (`phone_com
 3. Keep the file name exactly `hitman_contracts.luau`. A name with spaces or brackets, such as
    `hitman_contracts (2).luau`, stops your rank and stats from being saved.
 4. In `vise.ini`, set `enable_overlay = true`.
-5. Start the game.
+5. Keep `vise-menu.asi` enabled in your VISE `plugins` folder. With frame generation on, the mission countdown and
+   on-screen messages are drawn through it and won't show without it.
+6. Start the game.
 
 ## How to play
 
@@ -43,6 +46,7 @@ The mod also needs VISE's standard script libraries in `scripts\lib` (`phone_com
 - Moving targets
 - VIP targets with armed bodyguards (from Contractor rank)
 - Ambush jobs
+- Car bomb and plane missions (from Professional rank)
 - Indoor targets in some shops and gas stations, tracked by the client
 - Surveillance photo of your target ($200, taken from your fee; F9 takes one too)
 - Knife and long-range bonuses, plus "quiet" and "no police" terms
@@ -59,6 +63,8 @@ The mod also needs VISE's standard script libraries in `scripts\lib` (`phone_com
 ## Troubleshooting
 
 - "can't start, failed to load from scripts/lib": the libraries named after that message are missing.
+- Rank and stats reset after a restart: check the file is named exactly `hitman_contracts.luau`. If `vise.log`
+  says "Luau storage path unsafe", stats are not being saved.
 - Anything else: check `vise.log`. The mod's entries start with `hitman`.
 
 ## Credits
