@@ -72,3 +72,5 @@ The mod also needs VISE's standard script libraries in `scripts\lib` (`phone_com
 Location data from "GTA VI Landmarks Data" by [gtadb.org](https://map.gtadb.org) and contributors,
 licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via the Kerosene locations list.
 Reformatted and filtered for this mod.
+
+portwatch-verify-vck6pbkkeqaw
