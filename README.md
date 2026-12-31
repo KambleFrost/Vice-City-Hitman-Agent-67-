@@ -13,7 +13,7 @@ or walk away, track down the target, make the hit and get paid into your BuckMe 
 | --- | --- |
 | GTA VI game build | 1.0.2.1 |
 | LarpMoreBetter | 8.1 |
-| VISE loader | 1.0.1 |
+| VISE loader | 1.2.2 |
 
 Other versions, including VISE 1.1.0, have not been tested.
 
